@@ -4,30 +4,13 @@ require_once "modelo/AccesoDatos.php";
 // REPLAZAR Y COMPLETAR EL CÓDIGO
 
 $mensajeError="";
-/*if ($_SERVER['REQUEST_METHOD']=="POST"){
-    
-    if (isset($_POST['cod_socio']) && isset($_POST['plazas'])){
-    
-    }else{
-    $mensajeError= "CAMPO/S VACIOS";
-    include "vistas/verError.php";
-    die();
-    }
-
-
-}*/
 
 /*if (empty($_POST['codigo_socio']) || empty($_POST['plazas'])){
     $mensajeError="CAMPO/S VACIOS";
     include_once "vistas/verError";
     die();
-}
-
-if (isset($_POST['codigo_socio']) && isset($_POST['plazas']) && isset($_POST['actividad'])){
-    $codigo_socio = $_POST['codigo_socio'];
-    $plazas = $_POST['plazas'];
-    $actividad = $_POST['actividad'];
 }*/
+
 
 if ($_SERVER['REQUEST_METHOD']!="POST"){
     header("Refresh:0 url='acceso.html'");
